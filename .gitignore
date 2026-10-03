@@ -1,17 +1,18 @@
-# Python
+data/raw/
+data/UCI*/
+*.zip
+*.tar.gz
+*.pkl
+*.joblib
+*.npy
+*.npz
+*.h5
+*.pt
+*.ckpt
+.env
 __pycache__/
-*.py[cod]
-*$py.class
+.ipynb_checkpoints/
 .venv/
 venv/
-env/
-
-
-data/*
-!data/README.md
-
-# OS / IDE
 .DS_Store
-Thumbs.db
-.vscode/
-.idea/
+.pytest_cache/

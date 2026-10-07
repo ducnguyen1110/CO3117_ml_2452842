@@ -14,35 +14,64 @@ import numpy as np
 
 class GaussianNB:
     def __init__(self, var_smoothing=1e-9):
-        self.var_smoothing = var_smoothing
+        self.var_smoothing = float(var_smoothing)
         self.classes_ = None
-        self.class_priors_ = None
-        self.theta_ = None
-        self.var_ = None
+        self.priors_ = None
+        self.means_ = None
+        self.vars_ = None
 
     def fit(self, X, y):
         X = np.asarray(X, dtype=float)
         y = np.asarray(y)
 
-       
+        
         self.classes_ = np.sort(np.unique(y))
         n_samples, n_features = X.shape
         n_classes = len(self.classes_)
 
-        self.class_priors_ = np.zeros(n_classes, dtype=float)
-        self.theta_ = np.zeros((n_classes, n_features), dtype=float)
-        self.var_ = np.zeros((n_classes, n_features), dtype=float)
+        self.priors_ = np.zeros(n_classes)
+        self.means_ = np.zeros((n_classes, n_features))
+        self.vars_ = np.zeros((n_classes, n_features))
 
-  
-        epsilon = self.var_smoothing
+        
+        epsilon = self.var_smoothing * float(np.var(X, axis=0).max())
 
-        for idx, c in enumerate(self.classes_):
+       
+        for i, c in enumerate(self.classes_):
             X_c = X[y == c]
-            self.class_priors_[idx] = X_c.shape[0] / float(n_samples)
-            self.theta_[idx, :] = np.mean(X_c, axis=0)
-            self.var_[idx, :] = np.var(X_c, axis=0, ddof=0) + epsilon
+            self.priors_[i] = len(X_c) / n_samples
+            self.means_[i] = np.mean(X_c, axis=0)
+            self.vars_[i] = np.var(X_c, axis=0, ddof=0) + epsilon
 
         return self
+
+    def predict_log_proba(self, X):
+        X = np.asarray(X, dtype=float)
+        n_samples = X.shape[0]
+        n_classes = len(self.classes_)
+
+       
+        log_joint = np.zeros((n_samples, n_classes))
+
+        for i in range(n_classes):
+            mean = self.means_[i]
+            var = self.vars_[i]
+            log_prior = np.log(self.priors_[i])
+
+            
+            log_likelihood = -0.5 * np.sum(np.log(2.0 * np.pi * var)) \
+                             - 0.5 * np.sum(((X - mean) ** 2) / var, axis=1)
+
+            log_joint[:, i] = log_prior + log_likelihood
+
+      
+        max_val = np.max(log_joint, axis=1, keepdims=True)
+        log_evidence = max_val + np.log(np.sum(np.exp(log_joint - max_val), axis=1, keepdims=True))
+        return log_joint - log_evidence
+
+    def predict(self, X):
+        log_prob = self.predict_log_proba(X)
+        return self.classes_[np.argmax(log_prob, axis=1)]
 
 
 class MultinomialNB:

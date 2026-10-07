@@ -8,7 +8,7 @@ commit hashes (at least 7 characters). `python tools/check.py` verifies every ro
 | W01-W04 | PRE-RELEASE catch-up (Foundations, Decision Tree) | [catch-up](docs/pre-release/PRE_RELEASE_CATCHUP.md) | [release baseline](exercises/release-baseline-w01-w04.pdf) | 6f3ebce | e3d6bd4| release-baseline | PRE-RELEASE |
 | W05 | Perceptron, Delta Rule & Neural Networks (ANN) + onboarding | [docs/weekly/w05-perceptron.md](docs/weekly/w05-perceptron.md) |[exercises/w05-first-attempt.pdf](exercises/w05-first-attempt.pdf)  |8342d14  |24ae552  | w05 | COMPLETED |
 | W06 | Bayesian learning / Naive Bayes | [docs/weekly/w06-naive-bayes.md](docs/weekly/w06-naive-bayes.md)| [exercises/w06-first-attempt.pdf](exercises/w06-first-attempt.pdf) | b6ef34a | 66baf5d | w06 | COMPLETED |
-| W07 | Genetic Algorithms & Bayesian Networks (TAN), Part I closeout |  |  |  |  | w07, part1-final |  |
+| W07 | Genetic Algorithms & Bayesian Networks (TAN), Part I closeout | [docs/weekly/w07-bayesian-networks.md](docs/weekly/w07-bayesian-networks.md) | [exercises/w07-first-attempt.pdf](exercises/w07-first-attempt.pdf) | 11a1ca1 | 88c973a | w07, part1-final | ACTIVE |
 | W08 | MIDTERM (16 Oct) |  |  | n/a | n/a | w08-midterm | MIDTERM |
 | W09 | HMM / sequence modelling |  |  |  |  | w09 |  |
 | W10 | SVM: maximum and soft margin |  |  |  |  | w10 |  |

@@ -11,7 +11,7 @@ commit hashes (at least 7 characters). `python tools/check.py` verifies every ro
 | W07 | Genetic Algorithms & Bayesian Networks (TAN), Part I closeout | [docs/weekly/w07-bayesian-networks.md](docs/weekly/w07-bayesian-networks.md) | [exercises/w07-first-attempt.pdf](exercises/w07-first-attempt.pdf) | 11a1ca1 | 88c973a | w07, part1-final | ACTIVE |
 | W08 | MIDTERM (16 Oct) | [docs/weekly/w08-midterm.md](docs/weekly/w08-midterm.md) | [exercises/w08-rehearsal.pdf](exercises/w08-rehearsal.pdf) | n/a | n/a | w08-midterm | MIDTERM |
 | W09 | HMM / sequence modelling | [docs/weekly/w09-hmm.md](docs/weekly/w09-hmm.md) | [exercises/w09-first-attempt.pdf](exercises/w09-first-attempt.pdf)   |  170a707| 8eb97b9 | w09 | COMPLETED |
-| W10 | SVM: maximum and soft margin |  |  |  |  | w10 |  |
+| W10 | SVM: maximum and soft margin | [docs/weekly/w10-svm.md](docs/weekly/w10-svm.md) | [exercises/w10-first-attempt.pdf](exercises/w10-first-attempt.pdf)  | 4a49d64 | ba08d0d | w10 |  COMPLETED |
 | W11 | Kernel SVM, cross-model comparison |  |  |  |  | w11 |  |
 | W12 | PCA, curse of dimensionality |  |  |  |  | w12 |  |
 | W13 | LDA, feature engineering |  |  |  |  | w13 |  |

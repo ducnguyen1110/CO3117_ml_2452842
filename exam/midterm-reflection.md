@@ -46,4 +46,4 @@ In the timed diagnostic rehearsal, I achieved **5.75 / 10.0 points**:
 2. **Cheat Sheet Iteration:**
    * Condense redundant qualitative prose on the living two-page A4 cheat sheet (`exam/a4-notes-part2-final.pdf`) to prioritize essential matrix identities, dynamic programming recurrence relations, and kernel formulations.
 3. **Written-Exam Practice Routine:**
-   * During the Part II weekly drills (W09–W15) and the 90-minute Mock Final, practice under strict countdown timers without calculators or notes, focusing on immediate structured answers.
+   * During the Part II weekly drills (W09–W15) and the 90-minute Mock Final, practice under exam conditions (with a handheld scientific calculator and the permitted two-A4 sheet, but no notes or unauthorized materials)

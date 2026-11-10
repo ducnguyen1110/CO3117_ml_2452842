@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Pedagogical Objectives (Mục tiêu sư phạm)
+## 🎯 Pedagogical Objectives
 - Rigorous framing of ML tasks: input, target, decision context, label noise, and task formulation.
 - Validation methodologies under data constraints: 80/20 splits, K-fold CV, and detecting test-set leakage.
 - Performance metrics & asymmetric decision costs: Accuracy, Precision, Recall, F1, and cost sensitivity.
@@ -17,7 +17,7 @@
 
 ---
 
-## 📋 Problem Outline (Tóm tắt bài tập)
+## 📋 Problem Outline
 1. Activity 1: Learning problem framing (postal envelope routing, task objectives, classification vs regression).
 2. Activity 2: Evaluation under limited data (120 samples, 80/20 vs 5-fold CV, hyperparameter tuning leakage).
 3. Activity 3: Metrics and decision context (confusion matrix TP=36, FN=14, FP=30, TN=170, rare-event costs).

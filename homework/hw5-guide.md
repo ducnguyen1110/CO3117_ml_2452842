@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Pedagogical Objectives (Mục tiêu sư phạm)
+## 🎯 Pedagogical Objectives
 - Chromosome encoding design: Representing combinatorial search (feature selection) and handling constraint violations.
 - Fitness formulation under trade-offs: Balancing predictive performance against complexity penalties.
 - Genetic operators & representations: Applying mutation/crossover on bit strings and analyzing permutation constraints (TSP).
@@ -17,7 +17,7 @@
 
 ---
 
-## 📋 Problem Outline (Tóm tắt bài tập)
+## 📋 Problem Outline
 1. Activity 1: Chromosome representation design for 12 candidate feature selection, decoding, handling invalid states.
 2. Activity 2: Multi-objective fitness function design (accuracy reward vs feature count penalty), trade-off evaluation.
 3. Activity 3: Search operators on bit strings (mutation and crossover), why bitwise operators fail on permutation problems (TSP).

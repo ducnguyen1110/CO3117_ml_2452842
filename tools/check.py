@@ -3,7 +3,7 @@
 
     python tools/check.py                    # checkpoint inferred from today's date
     python tools/check.py --checkpoint w05   # or release-baseline, part1-final, part2-final
-    python tools/check.py --checkpoint hw3   # a handwritten homework set (hw1..hw5)
+    python tools/check.py --checkpoint hw3   # a handwritten homework set (hw1..hw10)
     python tools/check.py --no-tests         # skip the contract tests
     python tools/check.py --json out.json    # machine-readable result
 
@@ -37,18 +37,18 @@ PROTOCOL_KEYS = ["dataset", "dataset_version", "target", "use_case", "split_poli
 
 # ------------------------------------------------------------------ helpers
 def git(*args: str) -> str:
-    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True)
+    r = subprocess.run(["git", *args], cwd=ROOT, capture_output=True, text=True, check=False)
     return r.stdout.strip() if r.returncode == 0 else ""
 
 
 def commit_exists(sha: str) -> bool:
     return subprocess.run(["git", "cat-file", "-e", f"{sha}^{{commit}}"], cwd=ROOT,
-                          capture_output=True).returncode == 0
+                          capture_output=True, check=False).returncode == 0
 
 
 def is_ancestor(a: str, b: str) -> bool:
     return subprocess.run(["git", "merge-base", "--is-ancestor", a, b], cwd=ROOT,
-                          capture_output=True).returncode == 0
+                          capture_output=True, check=False).returncode == 0
 
 
 def wnum(week: str) -> int:
@@ -298,7 +298,7 @@ def check_commit_messages(rep: Report) -> None:
 def run_contract_tests(rep: Report, week: int) -> None:
     env = dict(os.environ, CO3117_WEEK=f"W{week:02d}", PYTHONHASHSEED="0")
     r = subprocess.run([sys.executable, "-m", "pytest", "-q", "-rfs", "tests/contract"],
-                       cwd=ROOT, env=env, capture_output=True, text=True)
+                       cwd=ROOT, env=env, capture_output=True, text=True, check=False)
     tail = "\n".join(r.stdout.strip().splitlines()[-15:])
     rep.add("contract tests", r.returncode in (0, 5), tail)
 
@@ -306,7 +306,7 @@ def run_contract_tests(rep: Report, week: int) -> None:
 # ------------------------------------------------------------------ main
 def main() -> int:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--checkpoint", help="w05..w15, release-baseline, part1-final, part2-final, hw1..hw5")
+    ap.add_argument("--checkpoint", help="w05..w15, release-baseline, part1-final, part2-final, hw1..hw10")
     ap.add_argument("--no-tests", action="store_true")
     ap.add_argument("--json")
     a = ap.parse_args()

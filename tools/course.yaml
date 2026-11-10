@@ -27,10 +27,10 @@ weeks:
 gates:
   release-baseline: {due: "2026-10-07T07:00", week: W05}
 
-# Tags for the two graded parts. part2-final is due two calendar days before the official final exam.
+# Tags for the two graded parts. The official final exam is on 17 Dec 2026.
 parts:
   part1-final: {due: "2026-10-14T23:59", week: W07}
-  part2-final: {due: null, week: W15}   # set when the final exam date is published
+  part2-final: {due: "2026-12-15T23:59", week: W15}
 
 # Handwritten homework sets (separate from the weekly drill). One set per Part I topic; the problem
 # sheets are in homework/ and on the course LMS. Submit ONE scanned PDF, homework/hwN-submission.pdf
@@ -45,6 +45,11 @@ homework:
   hw3: {due: "2026-10-07T07:00", week: W05, release: null, topic: "Artificial neural networks"}
   hw4: {due: "2026-10-14T23:59", week: W07, release: null, topic: "Bayesian learning and Bayesian networks"}
   hw5: {due: "2026-10-14T23:59", week: W07, release: null, topic: "Genetic algorithms"}
+  hw6: {due: "2026-11-11T23:59", week: W11, release: null, topic: "Hidden Markov Models and Sequence Modeling"}
+  hw7: {due: "2026-11-11T23:59", week: W11, release: null, topic: "Support Vector Machines and Kernel Methods"}
+  hw8: {due: "2026-12-02T23:59", week: W14, release: null, topic: "Dimensionality Reduction: PCA and LDA"}
+  hw9: {due: "2026-12-02T23:59", week: W14, release: null, topic: "Ensemble Learning: Bagging, Boosting and AdaBoost"}
+  hw10: {due: "2026-12-09T23:59", week: W15, release: null, topic: "Generative vs. Discriminative, CRF and Comprehensive Review"}
 
 # Depth-A components under tests/contract. A component is REQUIRED from the week listed;
 # before that week an unimplemented stub is skipped, from that week on it fails.

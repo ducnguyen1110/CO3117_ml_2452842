@@ -7,7 +7,7 @@ name: checkpoint-check
 
 on:
   push:
-    tags: ["w[0-9][0-9]", "w08-midterm", "release-baseline", "part1-final", "part2-final", "hw[1-5]"]
+    tags: ["w[0-9][0-9]", "w08-midterm", "release-baseline", "part1-final", "part2-final", "hw[1-9]", "hw10"]
 
 permissions:
   contents: read

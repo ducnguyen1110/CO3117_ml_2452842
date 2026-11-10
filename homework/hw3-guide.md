@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Pedagogical Objectives (Mục tiêu sư phạm)
+## 🎯 Pedagogical Objectives
 - Linear units & Perceptron mechanics: Weight update step, decision boundary margin, and XOR non-separability.
 - Activation function dynamics: Comparative trade-offs (Sigmoid, Tanh, ReLU) and vanishing gradients.
 - Hand-derived Backpropagation: Tracing a forward pass, output error signal, and weight update signs.
@@ -17,7 +17,7 @@
 
 ---
 
-## 📋 Problem Outline (Tóm tắt bài tập)
+## 📋 Problem Outline
 1. Activity 1: Perceptron step execution, linear decision boundary, and geometric proof of XOR non-separability.
 2. Activity 2: Activation comparative analysis (Sigmoid, Tanh, ReLU: range, zero-centering, saturation, vanishing gradients).
 3. Activity 3: Tiny backpropagation trace (x=1, hidden w=0.6, output v=-0.7, t=0): forward pass, error signals, update signs.

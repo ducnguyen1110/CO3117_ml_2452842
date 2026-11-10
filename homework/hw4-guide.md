@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Pedagogical Objectives (Mục tiêu sư phạm)
+## 🎯 Pedagogical Objectives
 - Likelihood as evidence: Interpreting likelihood functions for parameter plausibility without rote derivation.
 - Full Naive Bayes by hand: Calculating prior and conditional probabilities with Laplace add-one smoothing.
 - Graphical models & d-separation: Identifying active vs blocked paths and colliders/v-structures on a DAG.
@@ -17,7 +17,7 @@
 
 ---
 
-## 📋 Problem Outline (Tóm tắt bài tập)
+## 📋 Problem Outline
 1. Activity 1: Likelihood as evidence: biased coin 9 heads in 12 tosses, likelihood curve shaping plausible parameters.
 2. Activity 2: Full Naive Bayes by hand on 8-sample binary table with Laplace add-one smoothing, conditional independence.
 3. Activity 3: Bayesian Network d-separation on 5-node DAG (A->C<-B->E, C->D), blocked vs active paths under 4 conditioning sets.

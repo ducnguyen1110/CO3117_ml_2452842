@@ -8,7 +8,7 @@
 
 ---
 
-## 🎯 Pedagogical Objectives (Mục tiêu sư phạm)
+## 🎯 Pedagogical Objectives
 - Information-theoretic intuition: Qualitative ranking of node impurities followed by exact entropy calculations.
 - Splitting criteria: Evaluating candidate splits using weighted Gini impurity under CART principles.
 - Continuous attribute handling: Searching candidate cut points on numeric ranges without fixed exam templates.
@@ -17,7 +17,7 @@
 
 ---
 
-## 📋 Problem Outline (Tóm tắt bài tập)
+## 📋 Problem Outline
 1. Activity 1: Impurity intuition before calculation: ranking nodes (12,0), (9,3), (6,6) and entropy verification.
 2. Activity 2: Candidate split comparison with Gini: parent (11P, 7N) splitting into S1 vs S2, CART split preference.
 3. Activity 3: Continuous attributes as a search problem: numeric values (4..29), candidate cut points, impurity scoring.

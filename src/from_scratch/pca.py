@@ -11,14 +11,20 @@ import numpy as np
 
 
 def fit_pca(X, k):
-    X = np.asarray(X,dtype = float)
-    mean=  X.mean(axis = 0)
+    X = np.asarray(X, dtype=float)
+    mean = X.mean(axis=0)
     Xc = X - mean
-    return X
+
+    _, s, Vt = np.linalg.svd(Xc, full_matrices=False)
+
+    components = Vt[:k]
+    explained_variance = s[:k] ** 2 / (X.shape[0] - 1)
+
+    return mean, components, explained_variance
 
 def transform(X, mean, components):
-    X = np.asarray(x,dtype = float)
-    return (x-mean) @ components.T
+    X = np.asarray(X,dtype = float)
+    return (X-mean) @ components.T
 
 
 def inverse_transform(Z, mean, components):

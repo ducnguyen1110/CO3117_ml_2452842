@@ -11,12 +11,16 @@ import numpy as np
 
 
 def fit_pca(X, k):
-    raise NotImplementedError
-
+    X = np.asarray(X,dtype = float)
+    mean=  X.mean(axis = 0)
+    Xc = X - mean
+    return X
 
 def transform(X, mean, components):
-    raise NotImplementedError
+    X = np.asarray(x,dtype = float)
+    return (x-mean) @ components.T
 
 
 def inverse_transform(Z, mean, components):
-    raise NotImplementedError
+    Z = np.asarray(Z, dtype=float)
+    return Z @ components + mean

@@ -15,7 +15,7 @@ commit hashes (at least 7 characters). `python tools/check.py` verifies every ro
 | W11 | Kernel SVM, cross-model comparison |   [docs/weekly/w11-kernel-svm.md](docs/weekly/w11-kernel-svm.md) | [exercises/w11-first-attempt.pdf](exercises/w11-first-attempt.pdf)  | 44a3891 | c687257 | w11 | COMPLETED |
 | W12 | PCA, curse of dimensionality |  [docs/weekly/w12-pca.md](docs/weekly/w12-pca.md) | [exercises/w12-first-attempt.pdf](exercises/w12-first-attempt.pdf)  | 76e1e48 | 32738f9 | w12 | COMPLETED |
 | W13 | LDA, feature engineering |  [docs/weekly/w13-lda.md](docs/weekly/w13-lda.md) | [exercises/w13-first-attempt.pdf](exercises/w13-first-attempt.pdf)   | 7cc8995 | f369611 | w13 | COMPLETED |
-| W14 | Bagging, boosting, AdaBoost |  |  |  |  | w14 |  |
+| W14 | Bagging, boosting, AdaBoost |   [docs/weekly/w14-ensemble.md](docs/weekly/w14-ensemble.md) | [exercises/w14-first-attempt.pdf](exercises/w14-first-attempt.pdf)   | 758fe0a | ce3320d | w14 | COMPLETED |
 | W15 | Generative vs discriminative, Logistic/MaxEnt, CRF, synthesis |  |  |  |  | w15, part2-final |  |
 
 Status values: PRE-RELEASE (W01-W04), ACTIVE (current week), DONE (tag pushed), MIDTERM (W08).
